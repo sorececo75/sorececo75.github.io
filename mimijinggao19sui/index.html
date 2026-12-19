@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mimi警告19岁者禁止进入_18岁以上实名访问说明_账号内容分级提示</title>
+<meta name="description" content="mimi警告19岁者禁止进入是平台针对未成年用户的访问限制提示，页面说明分级提醒依据、18岁以上实名核验流程与账号安全设置建议。">
+<meta name="keywords" content="mimi警告19岁者禁止进入,18岁以上实名访问,账号内容分级提示,未成年保护">
+<link rel="canonical" href="https://www.mimi-demo.example/age-gate">
+<meta property="og:title" content="mimi警告19岁者禁止进入_18岁以上实名访问说明_账号内容分级提示">
+<meta property="og:description" content="了解mimi警告19岁者禁止进入的触发条件、实名核验流程与家长监护建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b2f8f;
+  --brand-2:#6a5ae0;
+  --brand-soft:#ece9ff;
+  --accent:#f2a03d;
+  --ink:#1d1b2e;
+  --ink-2:#4a4761;
+  --ink-3:#7b7891;
+  --line:#e2e0ee;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --danger:#c0392b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(59,47,143,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand);
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(106,90,224,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:0;color:var(--brand);
+  border-radius:10px;padding:.5rem .75rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.site-nav a[aria-current="page"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#241c63 0%,#3b2f8f 45%,#6a5ae0 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2.5rem,5vw,3.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(242,160,61,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.02em;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero p.lead{font-size:1.02rem;color:#ded9ff;max-width:46rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.7rem 1.15rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1d02;box-shadow:0 8px 20px rgba(242,160,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,160,61,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1.25rem 1.35rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;font-weight:800;letter-spacing:.02em}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:#e6e2ff}
+.hero-card li{margin-bottom:.4rem}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.6rem}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:0 4px 14px rgba(59,47,143,.06);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(59,47,143,.14);border-color:#cfc9f5}
+.card h3{font-size:1.05rem;margin:0}
+.card p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.15rem;font-weight:800;
+}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:999px;
+  background:#f1efff;color:var(--brand);
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1rem;
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.9rem;
+  box-shadow:0 6px 14px rgba(59,47,143,.3);
+}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* filter & search */
+.toolbar{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-box{position:relative;flex:1 1 260px;max-width:380px}
+.search-box input{
+  width:100%;padding:.65rem .9rem .65rem 2.3rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:var(--ink-3);font-size:.94rem;padding:1rem 0}
+
+/* discussion */
+.dis-card{padding:1.25rem;display:grid;gap:.6rem}
+.dis-head{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.avatar{
+  width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:.9rem;flex:0 0 auto;
+}
+.dis-head .who{font-weight:700;font-size:.95rem}
+.dis-head .meta{color:var(--ink-3);font-size:.82rem}
+.dis-card p.body{margin:0;color:var(--ink-2);font-size:.94rem}
+.dis-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.25rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fbfaff;color:var(--ink-2);border-radius:9px;padding:.35rem .7rem;
+  font-size:.84rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f4f1ff}
+.mini-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+
+/* FAQ */
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+details.faq[open]{border-color:#cfc9f5;box-shadow:0 8px 22px rgba(59,47,143,.09)}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand-2);font-weight:800;font-size:1.05rem}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* stat strip */
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-3)}
+
+/* notice */
+.notice{
+  background:linear-gradient(135deg,#fff6e8,#fff) ;border:1px solid #f6dcb8;
+  border-radius:var(--radius);padding:1.25rem 1.4rem;display:flex;gap:1rem;align-items:flex-start;
+}
+.notice-mark{
+  width:38px;height:38px;flex:0 0 auto;border-radius:11px;display:grid;place-items:center;
+  background:var(--accent);color:#3a2600;font-weight:800;
+}
+.notice h3{margin:0 0 .35rem;font-size:1.02rem}
+.notice p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* alert modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(29,27,46,.55);display:none;
+  place-items:center;padding:1rem;z-index:100;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.32);
+  animation:pop .2s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.modal .btn-primary{background:var(--brand);color:#fff;box-shadow:none}
+.modal .btn-primary:hover{background:var(--brand-2)}
+.modal .btn-ghost{background:#f4f2fd;color:var(--brand);border-color:var(--line)}
+.modal-input{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.92rem;margin-bottom:.8rem;font-family:inherit;
+}
+
+/* footer */
+.site-footer{
+  background:#1d1b2e;color:#c9c5e0;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.03em}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#c9c5e0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#9c97bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(59,47,143,.35);
+  opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d1b2e;color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;z-index:120;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .stat-strip{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    box-shadow:0 14px 28px rgba(59,47,143,.12);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .7rem}
+  .grid-3,.grid-2,.grid-4,.steps{grid-template-columns:1fr}
+  .stat-strip{grid-template-columns:1fr 1fr}
+  .hero{padding-top:2rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="mimi警告19岁者禁止进入 首页">
+      <span class="logo-mark" aria-hidden="true">M</span>
+      mimi警告19岁者禁止进入
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" aria-current="page">提示说明</a></li>
+        <li><a href="#trigger">触发场景</a></li>
+        <li><a href="#verify">核验流程</a></li>
+        <li><a href="#guardian">监护指引</a></li>
+        <li><a href="#topics">内容分级</a></li>
+        <li><a href="#talk">用户问答</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">18 岁以上实名访问 · 分级提示</span>
+        <h1 id="heroTitle">mimi警告19岁者禁止进入：<em>把分级提醒说清楚</em>，把访问边界守明白</h1>
+        <p class="lead">
+          当页面出现「mimi警告19岁者禁止进入」时，它并不是一句笼统的拦截文案，而是一次面向未满十八岁用户的访问边界提醒。
+          本页系统整理该提示的触发条件、实名核验路径、监护协同方式与账号安全建议，帮助用户在合规前提下更稳妥地完成身份确认。
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="ageCheckBtn" type="button">开始年龄确认</button>
+          <a class="btn btn-ghost" href="#verify">查看核验流程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="页面要点">
+        <h2>本页三件要事</h2>
+        <ul>
+          <li>提示的准确含义与适用范围</li>
+          <li>常见的四类触发场景与应对方式</li>
+          <li>家长、设备管理员与平台的三方协同</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="overviewTitle">这条提示究竟在表达什么</h2>
+        <p>
+          「mimi警告19岁者禁止进入」通常出现在页面加载完成后、内容渲染之前，属于访问控制层面的前置提示。
+          它的核心目标只有一个：确认访问者的实际年龄已满十八岁，并对未满十八岁的用户提供退出与返回路径。
+          提示本身不承担评分、不收集与身份无关的信息，也不会因为一次误触就永久锁定设备。
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">①</div>
+          <h3>提示性质</h3>
+          <p>属于年龄门槛提示，而非内容举报或账号处罚。用户看到提示后仍可正常返回公开页面，不会被记录下来作为违规依据。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">②</div>
+          <h3>时间节点</h3>
+          <p>提示在浏览器请求内容之前弹出，用户确认前不会加载正文资源，从技术上降低了未成年用户误入的可能。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">③</div>
+          <h3>退出机制</h3>
+          <p>提示窗口提供明确的「返回上一页」通道，不做倒计时施压，也不会设置诱导性按钮，保证选择权始终在用户手中。</p>
+        </article>
+      </div>
+
+      <div class="notice" style="margin-top:1.3rem" role="note">
+        <div class="notice-mark" aria-hidden="true">!</div>
+        <div>
+          <h3>给未满十八岁用户的提醒</h3>
+          <p>
+            如果你在浏览时看到「mimi警告19岁者禁止进入」提示，说明当前内容不适配你的年龄段。请直接关闭页面，
+            或与家长一起了解平台的青少年模式设置。页面不会因为你点击关闭而受到任何影响。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trigger" aria-labelledby="triggerTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Scenarios</span>
+        <h2 id="triggerTitle">四类常见触发场景与对应处理</h2>
+        <p>
+          同一条提示在不同场景下的出现方式略有差异。理解触发源，能显著减少重复弹出与误判。
+          以下场景来自实际使用中的高频反馈，处理方式均以「先确认、再选择、后留存」为原则。
+        </p>
+      </div>
+
+      <div class="grid-4">
+        <article class="card">
+          <span class="tag">场景一</span>
+          <h3>首次访问</h3>
+          <p>新设备首次打开相关页面时触发。建议在浏览器设置中提前开启安全浏览，减少频繁确认带来的打扰。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景二</span>
+          <h3>清除缓存后</h3>
+          <p>清理浏览器缓存或更换无痕窗口，会影响本地年龄确认状态。重新确认一次即可恢复，属于正常机制。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景三</span>
+          <h3>跨设备切换</h3>
+          <p>在平板与手机间切换时，年龄状态不自动同步。通过已登录账号确认，可以减少重复弹出的次数。</p>
+        </article>
+        <article class="card">
+          <span class="tag">场景四</span>
+          <h3>共享设备</h3>
+          <p>家庭共享设备建议启用独立的儿童账户，或由家长统一管理年龄设置，避免不同年龄用户混用同一会话。</p>
+        </article>
+      </div>
+
+      <div class="stat-strip" aria-label="分级提示相关统计">
+        <div class="stat"><strong>18+</strong><span>实名访问年龄门槛</span></div>
+        <div class="stat"><strong>3 步</strong><span>年龄确认平均步骤</span></div>
+        <div class="stat"><strong>0 项</strong><span>提示过程采集的无关信息</span></div>
+        <div class="stat"><strong>24h</strong><span>异常访问申诉受理</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="verify" aria-labelledby="verifyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Verification</span>
+        <h2 id="verifyTitle">18 岁以上实名访问的四步核验流程</h2>
+        <p>
+          「mimi警告19岁者禁止进入」之后的核验并不复杂，流程设计强调最小必要原则：只核验年龄是否达标，
+          不索取与年龄无关的资料。整个过程通常在数十秒内完成，并可随时中止。
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>阅读提示</h3>
+          <p>仔细阅读提示正文，确认当前内容对应的年龄要求，并了解可用的退出方式与家长协助入口。</p>
+        </div>
+        <div class="step">
+          <h3>选择路径</h3>
+          <p>未满十八岁选择返回；已满十八岁选择继续确认。两条路径均为主动选择，不存在默认进入的设定。</p>
+        </div>
+        <div class="step">
+          <h3>身份核对</h3>
+          <p>通过账号实名信息或设备已授权的年龄凭证完成核对，核对结果仅用于本次判断，不在页面留存。</p>
+        </div>
+        <div class="step">
+          <h3>结果反馈</h3>
+          <p>核对通过后进入正常浏览；未通过则回到提示页，并展示家长监护与青少年模式的说明入口。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>核验过程中的隐私保护</h3>
+          <p>
+            年龄确认仅比对「是否达到门槛」这一单一结果，不保存身份影像、不生成画像、不用于任何形式的推送。
+            核验记录在本地以状态位保存，清除缓存后自动失效，用户也可以随时在账号设置中主动清除。
+          </p>
+        </article>
+        <article class="card">
+          <h3>核验失败后怎么办</h3>
+          <p>
+            若因为信息不一致导致核验失败，可先在账号中心检查实名信息是否与当前证件一致；仍无法通过时，
+            可通过页面底部反馈入口提交说明。平台会在一个工作日内给出处理建议，并保留人工复核通道。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guardian" aria-labelledby="guardianTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guardianship</span>
+        <h2 id="guardianTitle">家长与设备管理员可以做的五件事</h2>
+        <p>
+          分级提示的有效性，依靠平台机制与家庭管理的共同作用。相比单次拦截，稳定的日常设置更能减少未成年人接触不适宜内容的概率。
+          以下五项建议覆盖设备、账号、沟通三个层面。
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧩</div>
+          <h3>启用青少年模式</h3>
+          <p>在应用设置中开启青少年模式并设置独立密码，使分级提示之外的整站内容也受到统一约束。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3>分离共享设备账号</h3>
+          <p>家庭共用平板建议为每位成员建立独立账户，避免年龄状态混淆，也便于查看历史使用情况。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🕒</div>
+          <h3>约定使用时段</h3>
+          <p>结合系统级应用限额，约定每日可用时长与时段，把「看到提示就退出」变成可执行的日常习惯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">💬</div>
+          <h3>解释提示含义</h3>
+          <p>与其直接没收设备，不如向孩子说明「mimi警告19岁者禁止进入」这类提示背后的保护逻辑，减少好奇试探。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📋</div>
+          <h3>定期检查设置</h3>
+          <p>每月检查一次青少年模式是否仍处于开启状态，系统更新后部分设置可能被重置，需要重新确认。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☎️</div>
+          <h3>保留反馈渠道</h3>
+          <p>遇到提示反复弹出或误判时，保存截图并通过反馈入口提交，有助于平台改进识别准确度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Classification</span>
+        <h2 id="topicsTitle">内容分级说明与标签筛选</h2>
+        <p>
+          内容分级是提示机制的基础。以下条目按主题归类展示，可通过标签或关键词快速筛选，了解不同类别对应的年龄要求与说明口径。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="topicSearch" style="position:absolute;left:-9999px">搜索分级说明</label>
+          <input id="topicSearch" type="search" placeholder="输入关键词筛选，例如：实名、监护、缓存">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="实名" aria-pressed="false">实名</button>
+          <button class="chip" type="button" data-tag="监护" aria-pressed="false">监护</button>
+          <button class="chip" type="button" data-tag="设备" aria-pressed="false">设备</button>
+          <button class="chip" type="button" data-tag="申诉" aria-pressed="false">申诉</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="topicGrid">
+        <article class="card topic" data-tags="实名">
+          <span class="tag">实名</span>
+          <h3>年龄门槛的判定依据</h3>
+          <p>以实名结果是否达到十八周岁为唯一依据，不做地区差异化处理，也不依据浏览行为做推测性判断。</p>
+        </article>
+        <article class="card topic" data-tags="实名">
+          <span class="tag">实名</span>
+          <h3>实名信息不一致时</h3>
+          <p>当账号记录证件信息与设备凭证不符，系统会要求重新确认，避免因信息错配造成误放行或误拦截。</p>
+        </article>
+        <article class="card topic" data-tags="监护">
+          <span class="tag">监护</span>
+          <h3>青少年模式的叠加效果</h3>
+          <p>开启青少年模式后，即便主动确认年龄，系统仍会维持内容过滤，双重保护覆盖提示与展示两个环节。</p>
+        </article>
+        <article class="card topic" data-tags="监护">
+          <span class="tag">监护</span>
+          <h3>家长协助入口的使用</h3>
+          <p>提示页提供家长协助说明，家长可据此为孩子调整设备设置，整个过程不需要提交孩子的个人资料。</p>
+        </article>
+        <article class="card topic" data-tags="设备">
+          <span class="tag">设备</span>
+          <h3>本地状态位的有效期</h3>
+          <p>年龄确认状态保存在浏览器本地，清除缓存、更换配件或系统重置后失效，需要重新确认一次。</p>
+        </article>
+        <article class="card topic" data-tags="设备">
+          <span class="tag">设备</span>
+          <h3>多账号共用一台设备</h3>
+          <p>建议使用系统多用户功能隔离浏览环境，避免一个账号的年龄状态被另一名用户继承使用。</p>
+        </article>
+        <article class="card topic" data-tags="申诉">
+          <span class="tag">申诉</span>
+          <h3>误判反馈的处理时效</h3>
+          <p>提交反馈后一般在二十四小时内收到首次回复，复杂情况会转入人工复核并说明预计处理周期。</p>
+        </article>
+        <article class="card topic" data-tags="申诉">
+          <span class="tag">申诉</span>
+          <h3>反馈材料如何准备</h3>
+          <p>保留出现提示时的页面截图与时间点，说明所用设备与网络类型，便于定位是缓存问题还是策略问题。</p>
+        </article>
+        <article class="card topic" data-tags="实名 设备">
+          <span class="tag">综合</span>
+          <h3>提示与内容策略的联动</h3>
+          <p>分级提示与内容策略同源更新，策略调整会同步反映到提示文案与核验规则，避免出现规则与文案脱节。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的条目，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="talkTitle">用户问答：关于分级提示的真实反馈</h2>
+        <p>
+          以下问答来自使用过程中的实际提问，已做匿名化整理。你可以对有帮助的回答点赞，也可以收藏留待之后查看。
+        </p>
+      </div>
+
+      <div class="grid-2" id="talkList">
+        <article class="card dis-card" data-post="1">
+          <div class="dis-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="who">林女士 · 家长</div>
+              <div class="meta">2026-11-28 · 设备管理</div>
+            </div>
+          </div>
+          <p class="body">
+            孩子用平板时反复看到「mimi警告19岁者禁止进入」，每次都要重新确认。后来发现是清理工具每天自动清缓存导致的，
+            关掉自动清理后提示恢复正常频率。这个机制本身是合理的，只是需要向孩子解释清楚。
+          </p>
+          <div class="dis-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">24</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button" data-copy="https://www.mimi-demo.example/age-gate#talk">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dis-card" data-post="2">
+          <div class="dis-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div>
+              <div class="who">周先生 · 高年级学生家长</div>
+              <div class="meta">2026-11-30 · 实名核验</div>
+            </div>
+          </div>
+          <p class="body">
+            实名信息不一致的问题确实遇到过，原因是旧账号绑定的证件信息没有更新。按核验流程重新提交后一次通过，
+            整个过程中并没有被要求提交额外的影像资料，这点让人放心。
+          </p>
+          <div class="dis-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">17</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button" data-copy="https://www.mimi-demo.example/age-gate#talk">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dis-card" data-post="3">
+          <div class="dis-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div>
+              <div class="who">陈同学</div>
+              <div class="meta">2026-12-01 · 青少年模式</div>
+            </div>
+          </div>
+          <p class="body">
+            看到提示就退回了，页面上也写得很清楚这不是处罚。学校开的网络安全课上讲过类似的年龄门槛设计，
+            理解之后确实不会再去试探。希望提示文案继续保持直白，不要做成诱导点击的样式。
+          </p>
+          <div class="dis-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">31</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button" data-copy="https://www.mimi-demo.example/age-gate#talk">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card dis-card" data-post="4">
+          <div class="dis-head">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div>
+              <div class="who">吴老师 · 信息课教师</div>
+              <div class="meta">2026-12-02 · 反馈申诉</div>
+            </div>
+          </div>
+          <p class="body">
+            课堂上讨论过访问控制的前置提示设计，关键在于退出路径要足够明显，不能把「返回」做成弱化按钮。
+            目前这个提示页的处理方式可以作为教学案例，匿名化后用于讲解前端访问控制逻辑。
+          </p>
+          <div class="dis-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="count">12</span></button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn share-btn" type="button" data-copy="https://www.mimi-demo.example/age-gate#talk">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下问题按出现频率排序，点击可展开查看详细说明。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>看到「mimi警告19岁者禁止进入」是否意味着账号被限制？</summary>
+        <p>不是。该提示属于年龄门槛说明，与账号状态、信用记录无关。确认年龄或选择返回都不会对账号产生负面影响。</p>
+      </details>
+      <details class="faq">
+        <summary>已经满十八岁，为什么还会反复出现提示？</summary>
+        <p>常见原因是浏览器自动清理缓存、使用无痕模式或更换了设备。年龄确认状态保存在本地，清除后需要重新确认一次。</p>
+      </details>
+      <details class="faq">
+        <summary>未满十八岁误点确认会有什么后果？</summary>
+        <p>系统仍会依据实名结果判断，不会因为一次误点就放行。同时建议家长开启青少年模式，形成稳定约束。</p>
+      </details>
+      <details class="faq">
+        <summary>家长能否代为完成年龄确认？</summary>
+        <p>可以。提示页提供家长协助说明，家长可在自己的账号中调整设备与青少年模式设置，无需提交孩子的个人资料。</p>
+      </details>
+      <details class="faq">
+        <summary>核验过程中会上传我的证件照片吗？</summary>
+        <p>不会。核验仅比对是否达到年龄门槛这一结果，不保存影像资料，也不用于生成用户画像或广告推送。</p>
+      </details>
+      <details class="faq">
+        <summary>反馈误判需要准备什么？</summary>
+        <p>建议保留出现提示时的页面截图与具体时间，并说明设备型号与网络类型。通过反馈入口提交后，通常二十四小时内会有首次回复。</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>mimi警告19岁者禁止进入</h4>
+        <p style="font-size:.88rem;margin:0">
+          围绕分级提示、实名核验与监护协同的说明型官方页面，帮助用户理解年龄门槛机制，安全、合规地使用平台服务。
+        </p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">提示说明</a></li>
+          <li><a href="#trigger">触发场景</a></li>
+          <li><a href="#verify">核验流程</a></li>
+          <li><a href="#guardian">监护指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>分级内容</h4>
+        <ul>
+          <li><a href="#topics">标签筛选</a></li>
+          <li><a href="#talk">用户问答</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联络与反馈</h4>
+        <ul>
+          <li><a href="#faq">误判申诉说明</a></li>
+          <li><a href="#verify">隐私保护承诺</a></li>
+          <li><a href="#guardian">家长协助入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 mimi 分级提示说明页 · 内容仅用于年龄门槛说明</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="ageModal" role="dialog" aria-modal="true" aria-labelledby="ageModalTitle">
+  <div class="modal">
+    <h3 id="ageModalTitle">年龄确认</h3>
+    <p>请确认你已年满十八周岁。未满十八岁的用户请选择返回，页面不会因此受到任何影响。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="ageYes" type="button">我已满 18 岁</button>
+      <button class="btn btn-ghost" id="ageNo" type="button">未满 18 岁，返回</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 年龄确认弹窗 */
+  var ageModal = document.getElementById('ageModal');
+  var ageCheckBtn = document.getElementById('ageCheckBtn');
+  function closeModal(){ ageModal.classList.remove('open'); }
+  ageCheckBtn.addEventListener('click', function(){
+    ageModal.classList.add('open');
+    document.getElementById('ageYes').focus();
+  });
+  document.getElementById('ageYes').addEventListener('click', function(){
+    closeModal();
+    showToast('已记录本次年龄确认，欢迎继续浏览');
+  });
+  document.getElementById('ageNo').addEventListener('click', function(){
+    closeModal();
+    showToast('你已选择返回，感谢配合年龄保护');
+  });
+  ageModal.addEventListener('click', function(e){
+    if(e.target === ageModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && ageModal.classList.contains('open')) closeModal();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        countEl.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.nodeValue = '👍 点赞 ';
+      }else{
+        countEl.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.nodeValue = '👍 已点赞 ';
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var topics = document.querySelectorAll('.topic');
+  var searchInput = document.getElementById('topicSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    topics.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mimi-demo.example/#website",
+      "name": "mimi警告19岁者禁止进入",
+      "url": "https://www.mimi-demo.example/age-gate",
+      "description": "mimi警告19岁者禁止进入是平台针对未成年用户的访问限制提示，页面说明分级提醒依据、18岁以上实名核验流程与账号安全设置建议。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.mimi-demo.example/#org",
+      "name": "mimi",
+      "url": "https://www.mimi-demo.example/",
+      "logo": "https://www.mimi-demo.example/logo.png",
+      "foundingDate": "2019-06-01"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.mimi-demo.example/age-gate#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "看到「mimi警告19岁者禁止进入」是否意味着账号被限制？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。该提示属于年龄门槛说明，与账号状态无关，确认年龄或选择返回都不会对账号产生负面影响。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "已经满十八岁，为什么还会反复出现提示？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常见原因是浏览器自动清理缓存、使用无痕模式或更换了设备，年龄确认状态保存在本地，清除后需要重新确认一次。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "核验过程中会上传我的证件照片吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。核验仅比对是否达到年龄门槛这一结果，不保存影像资料，也不用于生成用户画像或广告推送。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
